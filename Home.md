@@ -1,1 +1,1 @@
-## # Welcome to the SPSWENG wiki!
+## Welcome to the SPSWENG wiki!
