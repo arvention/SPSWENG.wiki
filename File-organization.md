@@ -11,6 +11,9 @@ Each java file should follow this format:
 3. Class decalarations
     
     3.1. Class static variables - First the public class variables, then the protected, then package level (no access modifier), and then the private.
+    
     3.2. Instance variables - First the public class variables, then the protected, then package level (no access modifier), and then the private.
+    
     3.3. Constructors
+
     3.4. Methods - Methods should be grouped by functionality, not by accessibility.
