@@ -1,1 +1,0 @@
-[Back to Coding Conventions](https://github.com/arvention/SPSWENG/wiki/Coding-Conventions)
