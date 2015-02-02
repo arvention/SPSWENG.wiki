@@ -17,5 +17,6 @@
 * Darren Paul Garcia
 * Hannah Elien Sibayan
 
+***
 
-Go to [Coding Convention](https://github.com/arvention/SPSWENG/wiki/Coding-Conventions)
+Go to [Coding Conventions](https://github.com/arvention/SPSWENG/wiki/Coding-Conventions)
