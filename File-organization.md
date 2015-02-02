@@ -17,3 +17,6 @@ Each java file should follow this format:
     3.3. Constructors
 
     3.4. Methods - Methods should be grouped by functionality, not by accessibility.
+
+***
+ Back to [Coding Conventions](https://github.com/arvention/SPSWENG/wiki/Coding-conventions/)
