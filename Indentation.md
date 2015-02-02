@@ -6,3 +6,6 @@ Tab should be used to indent lines. Lines are indented to show the scope of a ce
    * Break after a comma.
    * Break before an operator.
    * Align the new line with the beginning of the expression at the same level on the previous line.
+
+***
+ Back to [Coding Conventions](https://github.com/arvention/SPSWENG/wiki/Coding-conventions)
