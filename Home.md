@@ -16,3 +16,6 @@
 * Ramon Teodoro Arca
 * Darren Paul Garcia
 * Hannah Elien Sibayan
+
+
+Go to [Coding Convention](https://github.com/arvention/SPSWENG/wiki/Coding-Conventions)
