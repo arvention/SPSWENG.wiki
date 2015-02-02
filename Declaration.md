@@ -1,8 +1,10 @@
 1) Number per line. 
 
 Only one declaration per line.
+
  Example int jet; 
-         int tej;
+         
+int tej;
 
 2)Initialization.
 
