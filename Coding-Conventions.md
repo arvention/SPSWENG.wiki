@@ -5,6 +5,7 @@ The group will follow these coding conventions in this project:
 3. [White Spaces] (https://github.com/arvention/SPSWENG/wiki/White-Spaces)
 4. [Declaration](https://github.com/arvention/SPSWENG/wiki/Declaration)
 5. [Comments] (https://github.com/arvention/SPSWENG/wiki/Comments)
+6. [Naming Convention] (https://github.com/arvention/SPSWENG/wiki/Naming-Conventions)
 
 
 
