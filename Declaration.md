@@ -3,8 +3,9 @@
 Only one declaration per line.
 
  Example:
-int jet;   
-int tej;
+
+    int jet;   
+    int tej;
 
 2)Initialization.
 
