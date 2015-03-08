@@ -29,7 +29,8 @@ Note that a blank space should not be used between a method name and its opening
  
 
     A blank space should appear after commas in argument lists.
-    All binary operators except . should be separated from their operands by spaces. Blank spaces should never separate unary operators such as unary minus, increment ("++"), and decrement ("--") from their operands. Example:
+    All binary operators except . should be separated from their operands by spaces. 
+    Blank spaces should never separate unary operators such as unary minus, increment ("++"), and decrement ("--")     from their operands. Example:
 
         a += c + d;
         a = (a + b) / (c * d);
