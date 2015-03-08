@@ -1,8 +1,6 @@
-Each java file should follow this format:
-
 1. Beginning comments
 
-    All source file should begin with a comment that includes class name, developer, description and version log.
+    All source file should begin with a comment that includes class name, developer, description.
 
 2. Package and import statements
 
