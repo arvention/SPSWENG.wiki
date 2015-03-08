@@ -26,7 +26,8 @@ Comments written in the same line of code it describes. There should be a space 
 
 Example
     
-    if(Condition)     /*This example is cool*/
+    if(Condition)     
+        /*This example is cool*/
 
 4) End of Line comments 
 Can be used to comment out lines of the codes.
