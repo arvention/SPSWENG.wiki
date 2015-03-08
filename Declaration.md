@@ -2,8 +2,8 @@
 
 Only one declaration per line.
 
- Example int jet; 
-         
+ Example:
+int jet;   
 int tej;
 
 2)Initialization.
