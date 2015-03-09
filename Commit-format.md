@@ -2,5 +2,5 @@ The summary of a commit in GitHub should start with the user story number, follo
 
 Example:
 
-    US2-input of bio data - 03092015_1239
-    US2-adding of digital record - 03102015_1239
+    US2-input of bio data-03092015_1239
+    US2-adding of digital record-03102015_1239
