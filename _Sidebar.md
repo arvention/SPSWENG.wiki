@@ -7,3 +7,4 @@
 * [Declaration](https://github.com/arvention/SPSWENG/wiki/Declaration)
 * [Comments](https://github.com/arvention/SPSWENG/wiki/Comments)
 * [Naming Conventions](https://github.com/arvention/SPSWENG/wiki/Naming-Conventions)
+[Commit Format](https://github.com/arvention/SPSWENG/wiki/Commit-format)
